@@ -1,0 +1,19 @@
+NODE_ENV=development
+PORT=5000
+
+# FRONTEND_URL=http://localhost:5173
+FRONTEND_URL=https://nexgen-codeweb.netlify.app
+
+# MONGODB_URI=mongodb://localhost:27017/edu-erp-database
+MONGODB_URI=mongodb+srv://gtechmb27infinity:WOnr0GERtk2BHEAY@mernapp.tsabv7b.mongodb.net/?retryWrites=true&w=majority&appName=MERNapp/edu-erp-database
+
+JWT_SECRET=d3dd1f7ce2b7174724b919e44c17eb35a44354f49f00cf251551f5bc6b9042e28a70e15a60409e22958f06a8fdf2d661490c0edcf65cf4f6632fe17826cb8923
+JWT_EXPIRES_IN=30m
+
+EMAIL_HOST=smtp.gmail.com
+EMAIL_PORT=587
+EMAIL_SECURE=false
+EMAIL_USER=gtechmb27.infinity@gmail.com
+EMAIL_PASSWORD="prdx vfwg atbz lynb" 
+EMAIL_FROM_NAME="Nexgen ERP Serices Portal"
+EMAIL_FROM_ADDRESS=gtechmb27.infinity@gmail.com 

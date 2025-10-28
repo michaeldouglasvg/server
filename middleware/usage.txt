@@ -1,0 +1,20 @@
+// Basic authentication
+router.get('/profile', auth, getProfile);
+
+// Role-based authorization
+router.get('/admin/users', auth, authorize('admin'), getAllUsers);
+
+// Multiple roles
+router.get('/staff/data', auth, authorize('admin', 'staff'), getStaffData);
+
+// Privilege-based authorization
+router.delete('/critical-data', auth, authorizePrivilege('Level 1'), deleteCriticalData);
+
+// Combined role and privilege
+router.put('/system/config', auth, authorizeRoleAndPrivilege(['admin'], ['Level 1']), updateConfig);
+
+// Owner or admin access
+router.get('/user/:id', auth, authorizeOwnerOrAdmin, getUserById);
+
+// Student access control
+router.get('/student/:id/grades', auth, authorizeStudentAccess, getStudentGrades);
